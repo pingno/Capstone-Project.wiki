@@ -22,14 +22,16 @@
   * The user should be able to upload an album cover (image) and include a name and description.
   * The user should be able to modify their album such as creating, editing, or deleting their album along with all the posts and comments associated.
 
-** Posts
+## Posts
  * As an authenticated user, only if I currently have an album, I should be able to make daily posts describing my progress towards my goal or interest
  * The user should be able to create, edit, or delete any of their posts under the album.
 
-** Comments
+## Comments
  * As an authenticated user. I should be able to add, edit, or delete comments on other user's posts or albums.
  * I should not be able to comment on my own posts or albums.
 
-
+## Likes
+ * As an authenticated user, I should be able to give a like to another user's album or posts
+ * They should also be able to remove the likes as well.
 
 
