@@ -4,7 +4,8 @@
 
 
 ## Sign Up:
- * if I'm an unregistered user I should be given the option to login/signup to become a member on the navigation bar
+  * A user should be directed to the landing page with an introduction to the site, they will be given the option to login/signup through the navbar
+ or visit the homepage as a demo user.
   * The signup form modal/page will allow the user to create an account by entering a username, email, password, and confirm password
     * If the user inputs invalid data, the form should inform the user of validation errors and to try again
   * They can have the option of uploading a profile image or when directed to their account page.
@@ -23,7 +24,7 @@
   * The user should be able to modify their album such as creating, editing, or deleting their album along with all the posts and comments associated.
 
 ## Posts
- * As an authenticated user, only if I currently have an album, I should be able to make daily posts describing my progress towards my goal or interest
+ * As an authenticated user, only if I currently have an album, I should be able to make daily posts describing my progress toward my goal or interest
  * The user should be able to create, edit, or delete any of their posts under the album.
 
 ## Comments
