@@ -1,1 +1,1 @@
-![image](https://github.com/pingno/Capstone-Project/assets/22829169/aa140b9f-fcad-45db-a6ee-3ba2248265b6)
+![image](https://github.com/pingno/Capstone-Project/assets/22829169/e2c5a979-77df-4d62-b149-85f9072cd80a)
