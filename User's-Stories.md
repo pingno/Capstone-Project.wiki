@@ -18,4 +18,19 @@
   * BONUS - The user is able to login with the gmail account as well by clicking a button
  * 
 
+## Albums
+ * An authenticated user is able to create an album that represents an interest they have or a goal they're trying to achieve.
+  * The user should be able to upload an album cover (image) and include a name and description.
+  * The user should be able to modify their album such as creating, editing, or deleting their album along with all the posts and comments associated.
+
+** Posts
+ * As an authenticated user, only if I currently have an album, I should be able to make daily posts describing my progress towards my goal or interest
+ * The user should be able to create, edit, or delete any of their posts under the album.
+
+** Comments
+ * As an authenticated user. I should be able to add, edit, or delete comments on other user's posts or albums.
+ * I should not be able to comment on my own posts or albums.
+
+
+
 
