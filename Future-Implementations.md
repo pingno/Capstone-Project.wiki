@@ -1,8 +1,5 @@
-# 1. Followers
- * Users should be able to follow other users, as well as be followed by them too.
- * Users should have be able to see their follow count
- * User should be able to unfollow other users if they wish
+# Change Theme
+ * A user should be able to change the theme of the website from light or dark
 
-# 2. Likes
- * Users should be able to like a post, and every post should have a visible like counter
- * Users should also be able to unlike a post.
+# Search
+ * A user should be able to search for a category of albums that includes any of the words in the search bar.
