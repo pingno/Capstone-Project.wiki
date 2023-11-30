@@ -24,3 +24,13 @@
  * Users should be able to update a comment under a post
  * Users should be able to delete a comment under a post 
 
+## Followers
+ * Users should be able to view all of a User's followers and following
+ * Users should be able to follow a User
+ * Users should be able to unfollow a User
+
+## Likes
+
+ * Users should be able to view all of the profiles who have liked a Post
+ * Users should be able to like a post
+ * Users should be able to remove a like from a post.
