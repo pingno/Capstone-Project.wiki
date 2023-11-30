@@ -1,6 +1,6 @@
 ### Welcome to the Capstone-Project wiki!
 
-[Features List]()
+[Feature's List](https://github.com/pingno/Capstone-Project/wiki/Features-List)
 
 [Future Implementations](https://github.com/pingno/Capstone-Project/wiki/Future-Implementations)
 
