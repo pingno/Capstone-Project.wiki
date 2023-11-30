@@ -6,4 +6,4 @@
 
 [User's Stories](https://github.com/pingno/Capstone-Project/wiki/User's-Stories)
 
-[Wireframes]()
+[Wireframe](https://github.com/pingno/Capstone-Project/wiki/Wireframe)
