@@ -6,12 +6,12 @@
 ## Sign Up:
  * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form
  * When on the "/" landing page:
-   ** I would like to find a button on the navigation that clearly shows a sign up button that opens a modal
-   ** I would like to be able to enter my email, username, and preferred password with a confirm password field.
-   ** I will be given the option to upload a profile image, and a bio which can be updated later on.
-   ** I would like the website to sign me in successfully and direct me to the "/home" page.
+   * I would like to find a button on the navigation that clearly shows a sign up button that opens a modal
+   * I would like to be able to enter my email, username, and preferred password with a confirm password field.
+   * I will be given the option to upload a profile image, and a bio which can be updated later on.
+   * I would like the website to sign me in successfully and direct me to the "/home" page.
  * When I enter invalid data on the sign-up form:
-   ** I would like the form to inform me of validations that did not pass and notify me of the reasons these fields did not pass
+   * I would like the form to inform me of validations that did not pass and notify me of the reasons these fields did not pass
 
 ## Log in:
  * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form displayed on the landing page
