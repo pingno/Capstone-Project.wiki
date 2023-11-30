@@ -16,20 +16,20 @@
 ## Log in:
  * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form displayed on the landing page
   * When I'm on the "/" landing page:
-   ** I would like to enter my email and password on a clearly laid out form.
-   ** I would like the website to log me in upon successful completion so that I can access the site's functionality
+   * I would like to enter my email and password on a clearly laid out form.
+   * I would like the website to log me in upon successful completion so that I can access the site's functionality
   * When I enter invalid data on the log-in form:
-   ** I would like the website to inform me of the validations I failed to pass, and ntoify me of the reason these fields did not pass.
+   * I would like the website to inform me of the validations I failed to pass, and ntoify me of the reason these fields did not pass.
 
 ## Demo User:
  * As an unregistered and unauthorized user, I would like to find an easy to find "demo user" button on the "/" landing page to allow me to visit the site as a guest without signing up or logging in.
-  ** When I'm on either the sign up form modal or landing page where the log in form is:
+  * When I'm on either the sign up form modal or landing page where the log in form is:
     * I can click on the Demo User button to log me in and allow access as a normal user.  So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ## Log Out:
  * As a logged in user, I want to log out via a drop down menu in the navigation bar via an easy to find button for logging out.
-  ** While on any page of the site:
-  ** The navigation bar will have the option to display the user info along with the option to log out to keep my information secure and redirect back to the landing page. 
+  * While on any page of the site:
+  * The navigation bar will have the option to display the user info along with the option to log out to keep my information secure and redirect back to the landing page. 
 
 
 # 1. Albums
